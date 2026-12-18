@@ -13,10 +13,10 @@ const projects = [
     githubUrl: "https://github.com/aaryandiwan/Raahi",
   },
     {
-    title: "RagQA",
+    title: "RAG-QA",
     description:
       "A Retrieval-Augmented Generation (RAG) application using Google Gemini and Pinecone for interactive, document-grounded conversations.",
-    tags: ["Python", "Gemini API", "Pinecone", "Vector DB", "RAG"],
+    tags: ["Python", "Gemini API", "Pinecone"],
     image: "/projects/RAG-QA.jpg",
     githubUrl: "https://github.com/aaryandiwan/RAG-QA",
   },  
@@ -26,7 +26,24 @@ const projects = [
     tags: ["NLP", "Machine Learning", "Python", "Data Analysis"],
     image: "/projects/emotionsense.jpg", 
     githubUrl: "https://github.com/aaryandiwan/EmotionSense",
-  },  
+  }, 
+  {
+    title: "EpiPredict",
+    description:
+      "ML-powered epidemiological prediction system for disease trend forecasting.",
+    tags: ["Machine Learning", "Python", "Data Analysis"],
+    image: "/projects/epipredict.jpg",
+    githubUrl: "https://github.com/aaryandiwan/EpiPredict-ML",
+  }, 
+  
+  {
+    title: "IPLytics",
+    description:
+      "Data analytics platform analyzing IPL datasets for performance insights.",
+    tags: ["Data Analytics"],
+    image: "/projects/iplytics.jpg",
+    githubUrl: "https://github.com/aaryandiwan/IPLytics",
+  },
   
   {
     title: "FinRecon",
@@ -36,32 +53,7 @@ const projects = [
     image: "/projects/FInRecon.jpg",
     githubUrl: "https://github.com/aaryandiwan/FinRecon",
   },
-  
-  {
-    title: "GestureIQ",
-    description:
-      "An end-to-end Machine Learning pipeline for real-time hand gesture recognition with crowdsourced data collection.",
-    tags: ["Python", "MediaPipe", "scikit-learn", "OpenCV"],
-    image: "/projects/GestureIQ.jpg",
-    githubUrl: "https://github.com/aaryandiwan/GestureIQ",
-    liveUrl: "https://aaryandiwan.github.io/GestureIQ/web/"
-  },
-  {
-    title: "EpiPredict",
-    description:
-      "ML-powered epidemiological prediction system for disease trend forecasting.",
-    tags: ["Machine Learning", "Python", "Data Analysis"],
-    image: "/projects/epipredict.jpg",
-    githubUrl: "https://github.com/aaryandiwan/EpiPredict-ML",
-  },
-  {
-    title: "IPLytics",
-    description:
-      "Data analytics platform analyzing IPL datasets for performance insights.",
-    tags: ["Python", "Pandas", "Data Analytics"],
-    image: "/projects/iplytics.jpg",
-    githubUrl: "https://github.com/aaryandiwan/IPLytics",
-  },
+ 
   {
     title: "Revenue Drive",
     description:
