@@ -4,6 +4,14 @@ import { GlassCard } from "./ui/glass-card";
 import { AnimatedSection } from "./ui/animated-section";
 
 const projects = [
+  {
+    title: "Raahi",
+    description:
+      "A multi-agent travel planner that interprets requests, compares flight, train, and bus options, and supports human-approved booking simulations.",
+    tags: ["Python", "LangGraph", "LangChain", "Google Gemini", "Streamlit"],
+    image: "/projects/raahi.jpg",
+    githubUrl: "https://github.com/aaryandiwan/Raahi",
+  },
     {
     title: "RagQA",
     description:
